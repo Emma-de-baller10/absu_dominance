@@ -1,0 +1,7 @@
+*.out
+*.exe
+*.o
+__pycache__/
+*.pyc
+.env
+*.sqlite3
